@@ -2,7 +2,7 @@ module github.com/grafana/xk6-faker
 
 go 1.26.0
 
-toolchain go1.26.11
+toolchain go1.27.5
 
 require (
 	github.com/brianvoe/gofakeit/v6 v6.28.0
